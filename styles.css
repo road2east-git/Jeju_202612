@@ -25,7 +25,8 @@ main{max-width:1080px;margin:0 auto;padding:24px 20px 48px}
 /* Pinterest-style masonry: CSS columns */
 .gallery{columns:4 240px;column-gap:16px}
 .card{break-inside:avoid;margin:0 0 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.06)}
-.card img{width:100%;display:block;cursor:zoom-in}
+.card img,.card video{width:100%;display:block}
+.card img{cursor:zoom-in}
 .card-body{padding:12px 14px}
 .card-body h3{margin:0 0 4px;font-size:16px}
 .card-body p{margin:0;color:var(--muted);font-size:14px}
