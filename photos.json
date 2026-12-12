@@ -1,1 +1,70 @@
-[{"type": "video", "src": "photos/2026-12-12-airport-wait.mp4", "poster": "photos/2026-12-12-airport-wait.jpg", "title": "공항에서 기다리는 중", "date": "2026-12-12", "caption": "출발 전, 네 장을 순서대로 이어본 영상"}, {"caption": "KE1075, 11:10 출발", "date": "2026-12-12", "src": "https://picsum.photos/seed/jeju-flight/600/800", "title": "김포에서 제주"}, {"caption": "제주공항 13:30 인수", "date": "2026-12-12", "src": "https://picsum.photos/seed/jeju-rental/600/750", "title": "렌터카 GV80"}, {"caption": "17:00, 가족 4명", "date": "2026-12-12", "src": "https://picsum.photos/seed/jeju-choco/600/900", "title": "그린페블 초콜릿 만들기"}, {"caption": "STAY U 202호, 체험 후 체크인", "date": "2026-12-12", "src": "https://picsum.photos/seed/jeju-stay/600/700", "title": "아일랜드스테이"}, {"caption": "사진을 여기에 추가하세요", "date": "2026-12-13", "src": "https://picsum.photos/seed/jeju-sea/600/850", "title": "제주 바다"}, {"caption": "KE1244, 16:35 출발", "date": "2026-12-15", "src": "https://picsum.photos/seed/jeju-return/600/780", "title": "제주에서 김포"}]
+[
+  {
+    "type": "video",
+    "src": "photos/2026-12-12-airport-wait.mp4",
+    "poster": "photos/2026-12-12-airport-wait.jpg",
+    "title": "공항에서 기다리는 중",
+    "date": "2026-12-12",
+    "caption": "출발 전, 네 장을 순서대로 이어본 영상"
+  },
+  {
+    "src": "photos/2026-12-12-kart-helmet-1.jpg",
+    "title": "카트 타기 전 헬멧 셀카",
+    "date": "2026-12-12",
+    "caption": "액티브파크, 출발 준비 완료"
+  },
+  {
+    "src": "photos/2026-12-12-kart-helmet-2.jpg",
+    "title": "헬멧 셀카 한 장 더",
+    "date": "2026-12-12",
+    "caption": "액티브파크"
+  },
+  {
+    "src": "photos/2026-12-12-kart-dad-son-1.jpg",
+    "title": "아빠와 아들 카트",
+    "date": "2026-12-12",
+    "caption": "액티브파크 2인승 카트"
+  },
+  {
+    "src": "photos/2026-12-12-kart-dad-son-2.jpg",
+    "title": "아빠와 아들, 브이",
+    "date": "2026-12-12",
+    "caption": "액티브파크"
+  },
+  {
+    "src": "photos/2026-12-12-kart-mom-daughter-1.jpg",
+    "title": "엄마와 딸 카트",
+    "date": "2026-12-12",
+    "caption": "16번 카트 출발 전"
+  },
+  {
+    "src": "photos/2026-12-12-kart-mom-daughter-2.jpg",
+    "title": "엄마와 딸, 신나는 표정",
+    "date": "2026-12-12",
+    "caption": "액티브파크"
+  },
+  {
+    "src": "photos/2026-12-12-rope-swing.jpg",
+    "title": "밧줄 그네",
+    "date": "2026-12-12",
+    "caption": "카트 타고 나서도 에너지 넘치는 아이들"
+  },
+  {
+    "src": "photos/2026-12-12-hill-kids.jpg",
+    "title": "언덕 위 아이들",
+    "date": "2026-12-12",
+    "caption": "파란 하늘 아래"
+  },
+  {
+    "src": "photos/2026-12-12-chocolate-family.jpg",
+    "title": "그린페블 초콜릿 만들기",
+    "date": "2026-12-12",
+    "caption": "가족 네 명, 수제초콜릿 체험"
+  },
+  {
+    "src": "photos/2026-12-12-miffy-keyrings.jpg",
+    "title": "미피 키링",
+    "date": "2026-12-12",
+    "caption": "귤 옷 입은 미피들"
+  }
+]
