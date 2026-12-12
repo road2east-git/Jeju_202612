@@ -27,10 +27,14 @@ function render(){
     const card = document.createElement('article');
     card.className = 'card';
     card.dataset.id = p.id;
-    card.innerHTML = `<img loading="lazy" src="${p.src}" alt="${escapeHtml(p.title || '')}">
+    const media = p.type === 'video'
+      ? `<video controls loop muted playsinline preload="metadata" poster="${escapeHtml(p.poster || '')}" src="${escapeHtml(p.src)}"></video>`
+      : `<img loading="lazy" src="${escapeHtml(p.src)}" alt="${escapeHtml(p.title || '')}">`;
+    card.innerHTML = `${media}
       <div class="card-body"><h3>${escapeHtml(p.title || '제주')}</h3><p>${escapeHtml(p.caption || '')}</p>
       <div class="card-meta"><time>${dateLabel(p.date)}</time>${p.local ? '<button type="button" data-action="delete">삭제</button>' : ''}</div></div>`;
-    card.querySelector('img').addEventListener('click', () => openLightbox(p));
+    const img = card.querySelector('img');
+    if(img) img.addEventListener('click', () => openLightbox(p));
     const del = card.querySelector('[data-action="delete"]');
     if(del) del.addEventListener('click', () => deletePhoto(p.id));
     gallery.appendChild(card);
@@ -41,7 +45,7 @@ function openLightbox(p){
   const lb = document.getElementById('lightbox');
   document.getElementById('lightboxImg').src = p.src;
   document.getElementById('lightboxImg').alt = p.title || '';
-  document.getElementById('lightboxCaption').textContent = `${p.title || ''} · ${dateLabel(p.date)}${p.caption ? ' — ' + p.caption : ''}`;
+  document.getElementById('lightboxCaption').textContent = `${p.title || ''}, ${dateLabel(p.date)}${p.caption ? ', ' + p.caption : ''}`;
   lb.hidden = false;
 }
 document.getElementById('lightboxClose').addEventListener('click', () => document.getElementById('lightbox').hidden = true);
