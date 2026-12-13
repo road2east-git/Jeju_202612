@@ -5,144 +5,168 @@
     "poster": "photos/2026-12-12-airport-wait.jpg",
     "title": "공항에서 기다리는 중",
     "date": "2026-12-12",
-    "caption": "출발 전, 네 장을 순서대로 이어본 영상"
+    "caption": "출발 전, 네 장을 순서대로 이어본 영상",
+    "place": "김포공항"
   },
   {
     "src": "photos/2026-12-12-kart-helmet-1.jpg",
     "title": "카트 타기 전 헬멧 셀카",
     "date": "2026-12-12",
-    "caption": "액티브파크, 출발 준비 완료"
+    "caption": "액티브파크, 출발 준비 완료",
+    "place": "액티브파크"
   },
   {
     "src": "photos/2026-12-12-kart-helmet-2.jpg",
     "title": "헬멧 셀카 한 장 더",
     "date": "2026-12-12",
-    "caption": "액티브파크"
+    "caption": "액티브파크",
+    "place": "액티브파크"
   },
   {
     "src": "photos/2026-12-12-kart-dad-son-1.jpg",
     "title": "아빠와 아들 카트",
     "date": "2026-12-12",
-    "caption": "액티브파크 2인승 카트"
+    "caption": "액티브파크 2인승 카트",
+    "place": "액티브파크"
   },
   {
     "src": "photos/2026-12-12-kart-dad-son-2.jpg",
     "title": "아빠와 아들, 브이",
     "date": "2026-12-12",
-    "caption": "액티브파크"
+    "caption": "액티브파크",
+    "place": "액티브파크"
   },
   {
     "src": "photos/2026-12-12-kart-mom-daughter-1.jpg",
     "title": "엄마와 딸 카트",
     "date": "2026-12-12",
-    "caption": "16번 카트 출발 전"
+    "caption": "16번 카트 출발 전",
+    "place": "액티브파크"
   },
   {
     "src": "photos/2026-12-12-kart-mom-daughter-2.jpg",
     "title": "엄마와 딸, 신나는 표정",
     "date": "2026-12-12",
-    "caption": "액티브파크"
+    "caption": "액티브파크",
+    "place": "액티브파크"
   },
   {
     "src": "photos/2026-12-12-rope-swing.jpg",
     "title": "밧줄 그네",
     "date": "2026-12-12",
-    "caption": "카트 타고 나서도 에너지 넘치는 아이들"
+    "caption": "카트 타고 나서도 에너지 넘치는 아이들",
+    "place": "액티브파크"
   },
   {
     "src": "photos/2026-12-12-hill-kids.jpg",
     "title": "언덕 위 아이들",
     "date": "2026-12-12",
-    "caption": "파란 하늘 아래"
+    "caption": "파란 하늘 아래",
+    "place": "액티브파크"
   },
   {
     "src": "photos/2026-12-12-chocolate-family.jpg",
     "title": "그린페블 초콜릿 만들기",
     "date": "2026-12-12",
-    "caption": "가족 네 명, 수제초콜릿 체험"
+    "caption": "가족 네 명, 수제초콜릿 체험",
+    "place": "그린페블 초콜릿 체험"
   },
   {
     "src": "photos/2026-12-12-chocolate-toppings.jpg",
     "title": "초콜릿 토핑 고르기",
     "date": "2026-12-12",
-    "caption": "그린페블, 재료가 한가득"
+    "caption": "그린페블, 재료가 한가득",
+    "place": "그린페블 초콜릿 체험"
   },
   {
     "src": "photos/2026-12-12-chocolate-family-2.jpg",
     "title": "초콜릿 체험 가족 사진",
     "date": "2026-12-12",
-    "caption": "그린페블"
+    "caption": "그린페블",
+    "place": "그린페블 초콜릿 체험"
   },
   {
     "src": "photos/2026-12-12-son-chocolate.jpg",
     "title": "아들의 초콜릿 짜기",
     "date": "2026-12-12",
-    "caption": "집중하는 손길"
-  },
-  {
-    "src": "photos/2026-12-12-miffy-keyrings.jpg",
-    "title": "미피 키링",
-    "date": "2026-12-12",
-    "caption": "귤 옷 입은 미피들"
+    "caption": "집중하는 손길",
+    "place": "그린페블 초콜릿 체험"
   },
   {
     "src": "photos/2026-12-12-hwarohyang-dinner.jpg",
     "title": "화로향 저녁",
     "date": "2026-12-12",
-    "caption": "흑돼지 구이, 너무 좋았던 저녁"
+    "caption": "흑돼지 구이, 너무 좋았던 저녁",
+    "place": "화로향 저녁"
   },
   {
     "src": "photos/2026-12-12-hwarohyang-family-1.jpg",
     "title": "화로향 가족 셀카",
     "date": "2026-12-12",
-    "caption": "네 명 다 나온 저녁 사진"
+    "caption": "네 명 다 나온 저녁 사진",
+    "place": "화로향 저녁"
   },
   {
     "src": "photos/2026-12-12-hwarohyang-family-2.jpg",
     "title": "화로향에서 한 장 더",
     "date": "2026-12-12",
-    "caption": "흑돼지 저녁"
+    "caption": "흑돼지 저녁",
+    "place": "화로향 저녁"
   },
   {
     "src": "photos/2026-12-12-hwarohyang-family-3.jpg",
     "title": "화로향 마무리 셀카",
     "date": "2026-12-12",
-    "caption": "배부른 표정들"
+    "caption": "배부른 표정들",
+    "place": "화로향 저녁"
+  },
+  {
+    "src": "photos/2026-12-12-miffy-keyrings.jpg",
+    "title": "미피 키링",
+    "date": "2026-12-12",
+    "caption": "귤 옷 입은 미피들",
+    "place": "액세서리 가게"
   },
   {
     "src": "photos/2026-12-12-accessory-shop.jpg",
     "title": "액세서리 가게 구경",
     "date": "2026-12-12",
-    "caption": "저녁 먹고 쇼핑"
+    "caption": "저녁 먹고 쇼핑",
+    "place": "액세서리 가게"
   },
   {
     "src": "photos/2026-12-12-pokemon-cards.jpg",
     "title": "포켓몬 카드 진열대",
     "date": "2026-12-12",
-    "caption": "액세서리 가게에서 발견"
+    "caption": "액세서리 가게에서 발견",
+    "place": "액세서리 가게"
   },
   {
     "src": "photos/2026-12-12-son-shopping.jpg",
     "title": "아들의 쇼핑",
     "date": "2026-12-12",
-    "caption": "신중하게 고르는 중"
+    "caption": "신중하게 고르는 중",
+    "place": "액세서리 가게"
   },
   {
     "src": "photos/2026-12-12-daughter-necklace.jpg",
     "title": "딸의 목걸이 고르기",
     "date": "2026-12-12",
-    "caption": "쪼그려 앉아 꼼꼼히"
+    "caption": "쪼그려 앉아 꼼꼼히",
+    "place": "액세서리 가게"
   },
   {
     "src": "photos/2026-12-12-x-necklace.jpg",
     "title": "X 목걸이",
     "date": "2026-12-12",
-    "caption": "오늘의 득템"
+    "caption": "오늘의 득템",
+    "place": "액세서리 가게"
   },
   {
     "src": "photos/2026-12-12-night-walk.jpg",
     "title": "밤 산책",
     "date": "2026-12-12",
-    "caption": "숙소 가는 길, 흔들려도 신나는 발걸음"
+    "caption": "숙소 가는 길, 흔들려도 신나는 발걸음",
+    "place": "밤 산책"
   }
 ]
