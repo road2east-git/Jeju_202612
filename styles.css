@@ -48,4 +48,14 @@ footer{text-align:center;color:var(--muted);padding:24px;font-size:13px}
 .place-title .place-count{font-size:13px;color:var(--accent);font-weight:600}
 .place-gallery{columns:4 240px;column-gap:16px}
 @media(max-width:640px){.place-gallery{columns:2 160px}.place-title{font-size:19px}}
-.gallery{columns:auto}
+.gallery{columns:3 260px;column-gap:16px}
+
+.group-card{cursor:pointer}
+.cover-wrap{position:relative}
+.cover-wrap img{width:100%;display:block}
+.count-badge{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.65);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:34px;line-height:1;cursor:pointer;z-index:2}
+.lightbox-nav.prev{left:12px}
+.lightbox-nav.next{right:12px}
+.lightbox video{max-width:min(920px,94vw);max-height:78vh;border-radius:12px}
+@media(max-width:640px){.gallery{columns:2 160px}.lightbox-nav{width:40px;height:40px;font-size:28px}}
