@@ -108,7 +108,7 @@ document.querySelectorAll('.chip').forEach(btn => btn.addEventListener('click', 
 
 async function init(){
   try{
-    const res = await fetch('photos.json');
+    const res = await fetch('photos.json?v='+Date.now());
     allPhotos = await res.json();
   }catch{
     allPhotos = [];
