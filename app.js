@@ -13,18 +13,37 @@ function render(){
     gallery.innerHTML = '<p>아직 이 날짜의 사진이 없어요.</p>';
     return;
   }
+  const groups = [];
+  const byPlace = new Map();
   for(const p of list){
-    const card = document.createElement('article');
-    card.className = 'card';
-    const media = p.type === 'video'
-      ? `<video controls loop muted playsinline preload="metadata" poster="${escapeHtml(p.poster || '')}" src="${escapeHtml(p.src)}"></video>`
-      : `<img loading="lazy" src="${escapeHtml(p.src)}" alt="${escapeHtml(p.title || '')}">`;
-    card.innerHTML = `${media}
-      <div class="card-body"><h3>${escapeHtml(p.title || '제주')}</h3><p>${escapeHtml(p.caption || '')}</p>
-      <div class="card-meta"><time>${dateLabel(p.date)}</time></div></div>`;
-    const img = card.querySelector('img');
-    if(img) img.addEventListener('click', () => openLightbox(p));
-    gallery.appendChild(card);
+    const key = p.date + '|' + (p.place || '제주');
+    if(!byPlace.has(key)){ const g = {date:p.date, place:p.place || '제주', items:[]}; byPlace.set(key, g); groups.push(g); }
+    byPlace.get(key).items.push(p);
+  }
+  for(const g of groups){
+    const section = document.createElement('section');
+    section.className = 'place-group';
+    const h = document.createElement('h2');
+    h.className = 'place-title';
+    h.innerHTML = `${escapeHtml(g.place)} <span class="place-date">${dateLabel(g.date)}</span> <span class="place-count">${g.items.length}장</span>`;
+    section.appendChild(h);
+    const grid = document.createElement('div');
+    grid.className = 'place-gallery';
+    for(const p of g.items){
+      const card = document.createElement('article');
+      card.className = 'card';
+      const media = p.type === 'video'
+        ? `<video controls loop muted playsinline preload="metadata" poster="${escapeHtml(p.poster || '')}" src="${escapeHtml(p.src)}"></video>`
+        : `<img loading="lazy" src="${escapeHtml(p.src)}" alt="${escapeHtml(p.title || '')}">`;
+      card.innerHTML = `${media}
+        <div class="card-body"><h3>${escapeHtml(p.title || '제주')}</h3><p>${escapeHtml(p.caption || '')}</p>
+        <div class="card-meta"><time>${dateLabel(p.date)}</time></div></div>`;
+      const img = card.querySelector('img');
+      if(img) img.addEventListener('click', () => openLightbox(p));
+      grid.appendChild(card);
+    }
+    section.appendChild(grid);
+    gallery.appendChild(section);
   }
 }
 function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
