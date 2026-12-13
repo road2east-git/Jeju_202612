@@ -48,3 +48,4 @@ footer{text-align:center;color:var(--muted);padding:24px;font-size:13px}
 .place-title .place-count{font-size:13px;color:var(--accent);font-weight:600}
 .place-gallery{columns:4 240px;column-gap:16px}
 @media(max-width:640px){.place-gallery{columns:2 160px}.place-title{font-size:19px}}
+.gallery{columns:auto}
