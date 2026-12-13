@@ -35,8 +35,7 @@ function render(){
         <span class="count-badge">${g.items.length}장</span>
       </div>
       <div class="card-body"><h3>${escapeHtml(g.place)}</h3>
-      <p>눌러서 사진 ${g.items.length}장을 넘겨보세요</p>
-      <div class="card-meta"><time>${dateLabel(g.date)}</time></div></div>`;
+      <div class="card-meta"><time>${dateLabel(g.date)}</time><span>${g.items.length}장 보기</span></div></div>`;
     card.addEventListener('click', () => openGroup(g.items, 0));
     gallery.appendChild(card);
   }
